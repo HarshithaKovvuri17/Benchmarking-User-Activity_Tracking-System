@@ -1,0 +1,8 @@
+{
+  "db_ports": {
+    "postgres": 5432,
+    "mongodb": 27017
+  },
+  "test_user_id": "00000000-0000-0000-0000-000000000001",
+  "total_event_count": 5000000
+}
